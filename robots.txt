@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andreioconstrucoesereformas-ux.github.io/andreio-construcoes/sitemap.xml
